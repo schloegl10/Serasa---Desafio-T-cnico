@@ -1,0 +1,20 @@
+{
+  "branch": {
+    "name": "Filial Demo SP",
+    "city": "São Paulo",
+    "state": "SP"
+  },
+  "grainTypes": [
+    {"name": "Soja", "purchasePricePerTon": 1500},
+    {"name": "Milho", "purchasePricePerTon": 1200},
+    {"name": "Trigo", "purchasePricePerTon": 1800}
+  ],
+  "truckCount": 5,
+  "scaleCount": 3,
+  "tareWeightKg": 8000,
+  "dockStock": [
+    {"grainIndex": 0, "quantityTons": 10},
+    {"grainIndex": 1, "quantityTons": 80},
+    {"grainIndex": 2, "quantityTons": 5}
+  ]
+}

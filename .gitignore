@@ -1,0 +1,9 @@
+serasa-grain-backend/target/
+scripts/.e2e_state.json
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+
+scripts/__pycache__/
